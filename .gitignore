@@ -1,0 +1,23 @@
+# Local catalog endpoints, certificates and signing material
+/gradle/catalog/
+/local.properties
+.env*
+*.jks
+*.keystore
+*.pem
+*.key
+*.crt
+*.p12
+
+# Android Studio, Gradle and Kotlin
+.idea/
+*.iml
+.gradle/
+.kotlin/
+build/
+.DS_Store
+
+# Application packages
+*.apk
+*.aab
+*.apks

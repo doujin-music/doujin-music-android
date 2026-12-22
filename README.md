@@ -1,6 +1,7 @@
 # 同人音軌
 
-用 Android Studio 打开本目录即可开发 Kotlin 与 Jetpack Compose 客户端。
+这是 [doujin-music-archiver](https://github.com/doujin-music/doujin-music-archiver) 的独立 Android 客户端，使用 Kotlin 与 Jetpack Compose 开发。
+用 Android Studio 打开仓库根目录即可开发。
 未配置默认曲库时，首次启动会展示离线示例。
 
 ## 连接曲库
@@ -11,7 +12,7 @@
 需要离线预览时可在设置中点「浏览示例」，下次启动会保留选择。
 仅在可信网络中使用 HTTP，公网建议使用 HTTPS。
 
-自行部署曲库请参阅[主项目说明](../README.md)。
+自行部署曲库请参阅[服务端说明](https://github.com/doujin-music/doujin-music-archiver#readme)。
 本机联调时，标准 Android 模拟器可用 `http://10.0.2.2:8787`。
 USB 真机可运行 `adb reverse tcp:8787 tcp:8787`，再填写 `http://127.0.0.1:8787`。
 
@@ -101,12 +102,15 @@ USB 真机可运行 `adb reverse tcp:8787 tcp:8787`，再填写 `http://127.0.0.
 
 ## 构建
 
-使用 JDK 21、Android SDK 36 和 Gradle 8.13。
+安装 JDK 21 和 Android SDK 36，仓库内的 Gradle Wrapper 会使用 Gradle 8.13。
 在本目录运行以下命令，最低支持 Android 8.0。
 
 ```sh
 ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
 ```
 
-如果检出的源码不含 `gradle/wrapper`，可以使用本机 Gradle 8.13 的 `gradle` 命令替代 `./gradlew`。
 调试包输出到 `app/build/outputs/apk/debug/app-debug.apk`。
+
+## 许可证
+
+本项目使用 [MIT 许可证](LICENSE)。
